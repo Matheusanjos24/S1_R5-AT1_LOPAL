@@ -1,6 +1,6 @@
-let contador = 0;
-prompt("digite um numero para repetição");
-for (let i = 1; i < 11; i++) {
-        contador+= 1;
+let soma = 0;
 
- alert(contador);} // Mostra o número atual na tela
+for (let i = 1; i <= 10; i++){
+     soma = soma + i;
+     
+} alert(`A soma de todos os números de 1 até 10 é: ${soma}`);
