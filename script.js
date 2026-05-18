@@ -1,6 +1,12 @@
-let soma = 0;
+let numero = prompt("Digite o número da tabuada que você deseja:");
+numero = parseInt(numero);
+let resultadoFinal = "";
 
-for (let i = 1; i <= 10; i++){
-     soma = soma + i;
-     
-} alert(`A soma de todos os números de 1 até 10 é: ${soma}`);
+for (let i = 0;  i <= 10; i++){
+let resultado = numero * i;
+
+resultadoFinal = resultadoFinal + `${numero} * ${i} = ${resultado}\n`;
+
+
+}
+    alert(resultadoFinal);
